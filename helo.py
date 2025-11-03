@@ -1,1 +1,1 @@
-print("main")
+print("this is main")
